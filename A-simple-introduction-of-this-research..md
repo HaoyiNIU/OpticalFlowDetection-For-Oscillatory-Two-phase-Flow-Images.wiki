@@ -1,4 +1,4 @@
-Welcome to the OpticalFlowDetection-For-Oscillatory-Two-phase-Flow-Images wiki!
+**Welcome to the OpticalFlowDetection-For-Oscillatory-Two-phase-Flow-Images wiki!**
 
 The concept of phase refers to a thermodynamic system of which all physical properties are essentially uniform, including gas phase, liquid phase, and solid phase, such that the interface between phases can be clearly identiﬁed. Many engineering problems involve two-phase ﬂow, for instance, the gas-liquid ﬂow in petrochemical transportation, the gas-solid ﬂow in ﬂuidized bed, the liquid-solid ﬂow in sewerage treatment. Among such two-phase ﬂows, as related to heat and mass transfer, the gas-liquid ﬂow is particularly attracted lots of attentions. However, the gas-liquid ﬂow status is effectively complicated because of the bubbles and droplets which are generated in two-phase interactions. 
 
@@ -9,4 +9,8 @@ In our approach, visualized two-phase ﬂow patterns are ﬁrst represented by o
 corresponding to a motor speed, all traced optical ﬂow points can be extracted as a set of sequences of offset vectors; then, such offset sequences can be converted to symbolic sequences by discretizing offset vectors, so that the bag-of-words model, which is widely used in computer vision, can be applied to represent ﬂow patterns as feature vectors; therefore, ﬁnally, most existing classiﬁcation methods can be used to classify motor speeds with respect to ﬂow patterns. 
 
 Our experimental evaluation shows that,based on offset sequence classiﬁcation, all video clips can be correctly classiﬁed to corresponded motor speed, and therefore further indicates that two-phase ﬂow patterns can be learned. To the best of our knowledge, this is the ﬁrst paper to introduce visualized study of two-phase ﬂow patterns with machine learning techniques in related engineering domains, and we believe that our approach and results can be generalized to common two-phase ﬂow identiﬁcation problems. 
+
+**The following pics show the technical route and the classification result of this research respectively.**
+
 ![images](https://github.com/HaoyiNIU/OpticalFlowDetection-For-Oscillatory-Two-phase-Flow-Images/blob/master/flow%20chart3.jpg)
+![images](https://github.com/HaoyiNIU/OpticalFlowDetection-For-Oscillatory-Two-phase-Flow-Images/blob/master/result7.jpg)
